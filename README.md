@@ -27,6 +27,6 @@
 
 **`while(alive) { learn(); build(); repeat(); }`**
 
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-0d1117?style=for-the-badge&labelColor=0d1117&color=00ff88" />
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-0d1117?style=for-the-badge&labelColor=0d1117&color=1c8139" />
 
 </div>
