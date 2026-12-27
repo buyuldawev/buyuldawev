@@ -127,18 +127,6 @@ Developing a multiplayer game engine with room management, voting mechanics, and
 
 Har kuni yangi narsalarni o'rganish va yaxshiroq dasturchi bo'lish ustida ishlayman.
 
-## `05` // GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=buyuldawev&show_icons=true&theme=transparent&hide_border=true&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buyuldawev&layout=compact&theme=transparent&hide_border=true&title_color=00ff88&text_color=c9d1d9" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=buyuldawev&theme=transparent&hide_border=true&ring=00ff88&fire=00ff88&currStreakLabel=00ff88" />
-
-</div>
-
 ## `06` // Let's Connect
 
 ```bash
