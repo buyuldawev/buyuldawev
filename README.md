@@ -66,6 +66,7 @@ const developer = {
 
 **Frontend & Mobile**
 
+![React - Next](https://img.shields.io/badge/React_Native-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-0d1117?style=flat-square&logo=expo&logoColor=FFFFFF)
 
@@ -73,11 +74,12 @@ const developer = {
 
 ![Express](https://img.shields.io/badge/Express.js-0d1117?style=flat-square&logo=express&logoColor=FFFFFF)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-0d1117?style=flat-square&logo=socketdotio&logoColor=FFFFFF)
-![Telegram](https://img.shields.io/badge/Telegram_Bot-0d1117?style=flat-square&logo=telegram&logoColor=26A5E4)
+![Telegram_Bot](https://img.shields.io/badge/Telegram_Bot-0d1117?style=flat-square&logo=telegram&logoColor=26A5E4)
 
 **Database & Infrastructure**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
+![Postgres](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
 ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
 ![NATS](https://img.shields.io/badge/NATS-0d1117?style=flat-square&logo=natsdotio&logoColor=27AAE1)
 
